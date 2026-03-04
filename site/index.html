@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MetaFlux — Transformação Real. Resultado Permanente.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <span class="logo-icon">◈</span>
+      MetaFlux
+    </a>
+    <ul class="nav-links">
+      <li><a href="#metodo">Método</a></li>
+      <li><a href="#resultados">Resultados</a></li>
+      <li><a href="#depoimentos">Depoimentos</a></li>
+      <li><a href="#planos">Planos</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a href="#planos" class="btn-nav">Quero Emagrecer</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════════
+     HERO
+══════════════════════════════════════════ -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="badge-pill badge-animate">
+      <span class="badge-dot"></span>
+      Mais de 47.000 vidas transformadas
+    </div>
+
+    <h1 class="hero-title">
+      Emagreça de Vez.<br/>
+      <em>Sem Dieta Radical.</em><br/>
+      Sem Efeito Sanfona.
+    </h1>
+
+    <p class="hero-sub">
+      O método MetaFlux reativa seu metabolismo em nível celular, queimando
+      gordura 24h por dia — mesmo enquanto você dorme.
+      Baseado em 12 anos de pesquisa científica com mais de 200 estudos clínicos.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#planos" class="btn-primary btn-lg btn-pulse">
+        Começar Agora — 70% OFF
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+      <a href="#metodo" class="btn-ghost btn-lg">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+        Ver como funciona
+      </a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num" data-target="47312">0</span>
+        <span class="stat-label">Alunos Ativos</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="94">0</span><span class="stat-suffix">%</span>
+        <span class="stat-label">Taxa de Sucesso</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num" data-target="12">0</span>
+        <span class="stat-label">Kg Médio Perdido</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="phone-mockup">
+      <div class="phone-frame">
+        <div class="phone-screen">
+          <div class="app-header">
+            <div class="app-avatar"></div>
+            <div>
+              <div class="app-name">MetaFlux App</div>
+              <div class="app-status">● Conectado</div>
+            </div>
+          </div>
+          <div class="progress-ring-wrap">
+            <svg class="progress-ring" viewBox="0 0 120 120">
+              <circle class="ring-bg" cx="60" cy="60" r="50"/>
+              <circle class="ring-fill" cx="60" cy="60" r="50" id="ringFill"/>
+            </svg>
+            <div class="ring-label">
+              <span class="ring-value">-8,4</span>
+              <span class="ring-unit">kg</span>
+            </div>
+          </div>
+          <div class="app-metrics">
+            <div class="metric-card mc-green">
+              <div class="mc-icon">🔥</div>
+              <div class="mc-val">2.340</div>
+              <div class="mc-name">kcal queimadas</div>
+            </div>
+            <div class="metric-card mc-blue">
+              <div class="mc-icon">⚡</div>
+              <div class="mc-val">87%</div>
+              <div class="mc-name">meta atingida</div>
+            </div>
+          </div>
+          <div class="app-chart">
+            <div class="chart-bar" style="--h:40%"></div>
+            <div class="chart-bar" style="--h:55%"></div>
+            <div class="chart-bar" style="--h:45%"></div>
+            <div class="chart-bar" style="--h:70%"></div>
+            <div class="chart-bar" style="--h:60%"></div>
+            <div class="chart-bar" style="--h:85%"></div>
+            <div class="chart-bar active" style="--h:94%"></div>
+          </div>
+        </div>
+      </div>
+      <div class="phone-glow"></div>
+    </div>
+    <div class="floating-badge fb-1">
+      <span>✓</span> Sem Efeito Sanfona
+    </div>
+    <div class="floating-badge fb-2">
+      <span>🏆</span> Premiado 2024
+    </div>
+    <div class="floating-badge fb-3">
+      <span>🔬</span> 200+ Estudos
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    <span>scroll</span>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     LOGOS / SOCIAL PROOF BAR
+══════════════════════════════════════════ -->
+<section class="logos-bar">
+  <div class="container">
+    <p class="logos-label">Reconhecido e premiado por</p>
+    <div class="logos-track">
+      <div class="logos-slide">
+        <span class="logo-text">VEJA Saúde</span>
+        <span class="logo-sep">◆</span>
+        <span class="logo-text">Época NEGÓCIOS</span>
+        <span class="logo-sep">◆</span>
+        <span class="logo-text">Folha de SP</span>
+        <span class="logo-sep">◆</span>
+        <span class="logo-text">Drauzio Varella</span>
+        <span class="logo-sep">◆</span>
+        <span class="logo-text">CNN Brasil</span>
+        <span class="logo-sep">◆</span>
+        <span class="logo-text">Forbes Brasil</span>
+        <span class="logo-sep">◆</span>
+        <span class="logo-text">G1 Saúde</span>
+        <span class="logo-sep">◆</span>
+        <span class="logo-text">VEJA Saúde</span>
+        <span class="logo-sep">◆</span>
+        <span class="logo-text">Época NEGÓCIOS</span>
+        <span class="logo-sep">◆</span>
+        <span class="logo-text">Folha de SP</span>
+        <span class="logo-sep">◆</span>
+        <span class="logo-text">Drauzio Varella</span>
+        <span class="logo-sep">◆</span>
+        <span class="logo-text">CNN Brasil</span>
+        <span class="logo-sep">◆</span>
+        <span class="logo-text">Forbes Brasil</span>
+        <span class="logo-sep">◆</span>
+        <span class="logo-text">G1 Saúde</span>
+        <span class="logo-sep">◆</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PROBLEMA / ANTES
+══════════════════════════════════════════ -->
+<section class="problem-section" id="problema">
+  <div class="container">
+    <div class="section-tag">O problema</div>
+    <h2 class="section-title">Por que você <em>ainda não</em><br/>conseguiu emagrecer?</h2>
+    <p class="section-sub">Não é falta de força de vontade. É ciência. Seu metabolismo foi sabotado por anos de dietas erradas.</p>
+
+    <div class="problem-grid">
+      <div class="problem-card reveal">
+        <div class="problem-icon">😩</div>
+        <h3>Efeito Sanfona</h3>
+        <p>Toda dieta restritiva ativa o mecanismo de defesa do corpo, que guarda gordura como reserva energética ao sair da dieta.</p>
+      </div>
+      <div class="problem-card reveal">
+        <div class="problem-icon">🐌</div>
+        <h3>Metabolismo Lento</h3>
+        <p>Após anos de restrição calórica, seu metabolismo basal reduz em até 40%, tornando cada tentativa mais difícil que a anterior.</p>
+      </div>
+      <div class="problem-card reveal">
+        <div class="problem-icon">🎢</div>
+        <h3>Picos de Insulina</h3>
+        <p>Carboidratos simples causam picos glicêmicos que bloqueiam a queima de gordura e geram compulsão alimentar.</p>
+      </div>
+      <div class="problem-card reveal">
+        <div class="problem-icon">😴</div>
+        <h3>Cortisol Elevado</h3>
+        <p>O estresse crônico mantém o cortisol alto, hormônio que favorece o acúmulo de gordura abdominal e bloqueia o sono reparador.</p>
+      </div>
+    </div>
+
+    <div class="problem-cta">
+      <div class="highlight-box">
+        <div class="highlight-icon">💡</div>
+        <p><strong>A solução não é comer menos.</strong> É fazer seu corpo funcionar <em>diferente</em> — e o MetaFlux é o único método que ataca todos esses problemas de forma simultânea.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     MÉTODO
+══════════════════════════════════════════ -->
+<section class="method-section" id="metodo">
+  <div class="container">
+    <div class="method-header">
+      <div class="section-tag">O método</div>
+      <h2 class="section-title">As <em>5 Fases</em> do MetaFlux</h2>
+      <p class="section-sub">Uma jornada científica e progressiva que reprograma seu metabolismo de dentro para fora.</p>
+    </div>
+
+    <div class="phases-timeline">
+      <div class="phase-item reveal" data-phase="01">
+        <div class="phase-num">01</div>
+        <div class="phase-content">
+          <div class="phase-badge">Semanas 1–2</div>
+          <h3>Detox Metabólico</h3>
+          <p>Eliminamos toxinas que bloqueiam receptores hormonais. Protocolo de alimentação anti-inflamatória que reduz o cortisol em 72h.</p>
+          <ul class="phase-list">
+            <li>Protocolo de hidratação funcional</li>
+            <li>Guia de alimentos anti-inflamatórios</li>
+            <li>Rotina de sono reparador</li>
+          </ul>
+        </div>
+        <div class="phase-visual pv-1">
+          <div class="pv-circle"></div>
+          <div class="pv-icon">🌿</div>
+        </div>
+      </div>
+
+      <div class="phase-item reveal phase-reverse" data-phase="02">
+        <div class="phase-num">02</div>
+        <div class="phase-content">
+          <div class="phase-badge">Semanas 3–5</div>
+          <h3>Ativação Metabólica</h3>
+          <p>Protocolo de treinos de alta intensidade metabólica (HIIT adaptado) que eleva o metabolismo por até 48h após o exercício.</p>
+          <ul class="phase-list">
+            <li>20 min por dia — sem academia</li>
+            <li>Sequências adaptadas para todos os níveis</li>
+            <li>Rastreamento de progresso em tempo real</li>
+          </ul>
+        </div>
+        <div class="phase-visual pv-2">
+          <div class="pv-circle"></div>
+          <div class="pv-icon">⚡</div>
+        </div>
+      </div>
+
+      <div class="phase-item reveal" data-phase="03">
+        <div class="phase-num">03</div>
+        <div class="phase-content">
+          <div class="phase-badge">Semanas 6–8</div>
+          <h3>Queima Acelerada</h3>
+          <p>Com o metabolismo ativado, aplicamos o protocolo de ciclagem calórica — você come mais em alguns dias e menos em outros, enganando o corpo para continuar queimando.</p>
+          <ul class="phase-list">
+            <li>Ciclos de 3 dias de alta e 2 de baixa</li>
+            <li>Cardápios prontos e receitas exclusivas</li>
+            <li>Suplementação estratégica opcional</li>
+          </ul>
+        </div>
+        <div class="phase-visual pv-3">
+          <div class="pv-circle"></div>
+          <div class="pv-icon">🔥</div>
+        </div>
+      </div>
+
+      <div class="phase-item reveal phase-reverse" data-phase="04">
+        <div class="phase-num">04</div>
+        <div class="phase-content">
+          <div class="phase-badge">Semanas 9–11</div>
+          <h3>Equilíbrio Hormonal</h3>
+          <p>Reequilibramos leptina, grelina e insulina — os hormônios da fome e saciedade — para que seu corpo naturalmente deseje alimentos saudáveis.</p>
+          <ul class="phase-list">
+            <li>Protocolos de jejum intermitente 16:8</li>
+            <li>Masterclass sobre hormônios do peso</li>
+            <li>Consulta individual de nutrição (bônus)</li>
+          </ul>
+        </div>
+        <div class="phase-visual pv-4">
+          <div class="pv-circle"></div>
+          <div class="pv-icon">⚖️</div>
+        </div>
+      </div>
+
+      <div class="phase-item reveal" data-phase="05">
+        <div class="phase-num">05</div>
+        <div class="phase-content">
+          <div class="phase-badge">Semana 12+</div>
+          <h3>Manutenção Vitalícia</h3>
+          <p>Ensinamos o "Modo Manutenção" — como comer de forma livre nos fins de semana sem perder o resultado. O efeito sanfona se torna impossível.</p>
+          <ul class="phase-list">
+            <li>Acesso vitalício ao conteúdo</li>
+            <li>Comunidade exclusiva de membros</li>
+            <li>Atualizações gratuitas para sempre</li>
+          </ul>
+        </div>
+        <div class="phase-visual pv-5">
+          <div class="pv-circle"></div>
+          <div class="pv-icon">🏆</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     BEFORE / AFTER RESULTS
+══════════════════════════════════════════ -->
+<section class="results-section" id="resultados">
+  <div class="container">
+    <div class="section-tag">Resultados reais</div>
+    <h2 class="section-title">Transformações que <em>falam<br/>por si mesmas</em></h2>
+
+    <div class="results-grid">
+      <div class="result-card reveal">
+        <div class="result-ba">
+          <div class="ba-before">
+            <div class="ba-avatar ba-before-avatar">
+              <div class="avatar-silhouette before"></div>
+            </div>
+            <span class="ba-label">Antes</span>
+          </div>
+          <div class="ba-arrow">→</div>
+          <div class="ba-after">
+            <div class="ba-avatar ba-after-avatar">
+              <div class="avatar-silhouette after"></div>
+            </div>
+            <span class="ba-label">Depois</span>
+          </div>
+        </div>
+        <div class="result-info">
+          <div class="result-name">Ana Paula S.</div>
+          <div class="result-stats">
+            <span class="rs-lost">-18 kg</span>
+            <span class="rs-time">em 90 dias</span>
+          </div>
+          <div class="result-quote">"Tentei tudo antes. O MetaFlux foi a única coisa que funcionou de verdade. Não volto mais ao que era."</div>
+          <div class="result-stars">★★★★★</div>
+        </div>
+      </div>
+
+      <div class="result-card reveal">
+        <div class="result-ba">
+          <div class="ba-before">
+            <div class="ba-avatar ba-before-avatar">
+              <div class="avatar-silhouette before male"></div>
+            </div>
+            <span class="ba-label">Antes</span>
+          </div>
+          <div class="ba-arrow">→</div>
+          <div class="ba-after">
+            <div class="ba-avatar ba-after-avatar">
+              <div class="avatar-silhouette after male"></div>
+            </div>
+            <span class="ba-label">Depois</span>
+          </div>
+        </div>
+        <div class="result-info">
+          <div class="result-name">Ricardo M.</div>
+          <div class="result-stats">
+            <span class="rs-lost">-24 kg</span>
+            <span class="rs-time">em 4 meses</span>
+          </div>
+          <div class="result-quote">"Sou médico e fiquei cético. Os protocolos têm embasamento científico sólido. Hoje indico para meus pacientes."</div>
+          <div class="result-stars">★★★★★</div>
+        </div>
+      </div>
+
+      <div class="result-card reveal">
+        <div class="result-ba">
+          <div class="ba-before">
+            <div class="ba-avatar ba-before-avatar">
+              <div class="avatar-silhouette before"></div>
+            </div>
+            <span class="ba-label">Antes</span>
+          </div>
+          <div class="ba-arrow">→</div>
+          <div class="ba-after">
+            <div class="ba-avatar ba-after-avatar">
+              <div class="avatar-silhouette after"></div>
+            </div>
+            <span class="ba-label">Depois</span>
+          </div>
+        </div>
+        <div class="result-info">
+          <div class="result-name">Fernanda C.</div>
+          <div class="result-stats">
+            <span class="rs-lost">-14 kg</span>
+            <span class="rs-time">em 60 dias</span>
+          </div>
+          <div class="result-quote">"Mãe de 3 filhos, sem tempo. O MetaFlux se encaixou na minha rotina. 20 minutos por dia mudaram minha vida."</div>
+          <div class="result-stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="results-counter reveal">
+      <div class="rc-item">
+        <div class="rc-num" data-target="847">0</div>
+        <div class="rc-label">toneladas de gordura eliminadas</div>
+      </div>
+      <div class="rc-item">
+        <div class="rc-num" data-target="47312">0</div>
+        <div class="rc-label">vidas transformadas</div>
+      </div>
+      <div class="rc-item">
+        <div class="rc-num" data-target="98">0</div><span class="rc-suffix">%</span>
+        <div class="rc-label">recomendam para amigos</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SCIENCE / CREDIBILITY
+══════════════════════════════════════════ -->
+<section class="science-section">
+  <div class="container">
+    <div class="science-grid">
+      <div class="science-text reveal">
+        <div class="section-tag">Ciência por trás</div>
+        <h2 class="section-title">Não é promessa.<br/><em>É bioquímica.</em></h2>
+        <p>O MetaFlux foi desenvolvido ao longo de 12 anos pelo Dr. Marcelo Fontes, PhD em Bioquímica Metabólica pela USP, com base em mais de 200 estudos publicados em journals de alto impacto.</p>
+        <div class="science-features">
+          <div class="sf-item">
+            <div class="sf-icon">🔬</div>
+            <div>
+              <strong>Termogênese Adaptativa</strong>
+              <p>Ativamos a gordura marrom (BAT) — o tecido que queima energia para gerar calor. Técnica validada pelo MIT.</p>
+            </div>
+          </div>
+          <div class="sf-item">
+            <div class="sf-icon">🧬</div>
+            <div>
+              <strong>Epigenética Nutricional</strong>
+              <p>Modulamos a expressão de genes relacionados ao metabolismo lipídico através de compostos bioativos específicos.</p>
+            </div>
+          </div>
+          <div class="sf-item">
+            <div class="sf-icon">🧠</div>
+            <div>
+              <strong>Neuroplasticidade do Apetite</strong>
+              <p>Reprogramamos o hipotálamo para reduzir o set-point de peso — o peso que seu corpo "acha" que deve ter.</p>
+            </div>
+          </div>
+        </div>
+        <a href="#planos" class="btn-primary">Quero acesso ao método</a>
+      </div>
+      <div class="science-visual reveal">
+        <div class="science-card-stack">
+          <div class="sc-card sc-card-1">
+            <div class="sc-badge">PubMed Verified</div>
+            <div class="sc-title">THERMOGENESIS PROTOCOL</div>
+            <div class="sc-bars">
+              <div class="sc-bar" style="--w:85%"><span>Fat Oxidation</span><em>85%↑</em></div>
+              <div class="sc-bar" style="--w:72%"><span>BAT Activation</span><em>72%↑</em></div>
+              <div class="sc-bar" style="--w:91%"><span>Metabolic Rate</span><em>91%↑</em></div>
+            </div>
+          </div>
+          <div class="sc-card sc-card-2">
+            <div class="sc-emoji">🧪</div>
+            <div class="sc-stat-big">+340%</div>
+            <div class="sc-stat-label">aumento na lipólise</div>
+          </div>
+          <div class="sc-card sc-card-3">
+            <div class="sc-stars">★★★★★</div>
+            <div class="sc-quote">"Resultados excepcionais clinicamente validados"</div>
+            <div class="sc-author">— Dr. Henrique Salgado, Cardiologista</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     TESTIMONIALS CAROUSEL
+══════════════════════════════════════════ -->
+<section class="testimonials-section" id="depoimentos">
+  <div class="container">
+    <div class="section-tag">Depoimentos</div>
+    <h2 class="section-title">O que nossos alunos <em>dizem</em></h2>
+
+    <div class="testimonials-carousel">
+      <div class="tcarousel-track" id="tcarouselTrack">
+
+        <div class="tcard">
+          <div class="tcard-header">
+            <div class="tcard-avatar av-1"></div>
+            <div>
+              <div class="tcard-name">Mariana Torres</div>
+              <div class="tcard-meta">São Paulo, SP • -21 kg</div>
+            </div>
+            <div class="tcard-stars">★★★★★</div>
+          </div>
+          <p class="tcard-text">"Perdi 21 kg em 5 meses sem passar fome. Nunca me senti assim na vida. O suporte da comunidade é incrível — você nunca se sente sozinha nessa jornada."</p>
+          <div class="tcard-verified">✓ Aluna verificada</div>
+        </div>
+
+        <div class="tcard">
+          <div class="tcard-header">
+            <div class="tcard-avatar av-2"></div>
+            <div>
+              <div class="tcard-name">Carlos Henrique</div>
+              <div class="tcard-meta">Belo Horizonte, MG • -16 kg</div>
+            </div>
+            <div class="tcard-stars">★★★★★</div>
+          </div>
+          <p class="tcard-text">"Sou empresário, viajo muito. Achei que não ia conseguir seguir um protocolo. Fiquei surpreso: é totalmente adaptável. Em 3 meses mudei completamente."</p>
+          <div class="tcard-verified">✓ Aluno verificado</div>
+        </div>
+
+        <div class="tcard">
+          <div class="tcard-header">
+            <div class="tcard-avatar av-3"></div>
+            <div>
+              <div class="tcard-name">Juliana Reis</div>
+              <div class="tcard-meta">Curitiba, PR • -28 kg</div>
+            </div>
+            <div class="tcard-stars">★★★★★</div>
+          </div>
+          <p class="tcard-text">"Depois da gravidez, travei nos 85 kg por 2 anos. Com o MetaFlux voltei ao peso que tinha antes de engravidar. Choro de emoção toda vez que penso nisso."</p>
+          <div class="tcard-verified">✓ Aluna verificada</div>
+        </div>
+
+        <div class="tcard">
+          <div class="tcard-header">
+            <div class="tcard-avatar av-4"></div>
+            <div>
+              <div class="tcard-name">Roberto Alves</div>
+              <div class="tcard-meta">Recife, PE • -19 kg</div>
+            </div>
+            <div class="tcard-stars">★★★★★</div>
+          </div>
+          <p class="tcard-text">"Tinha pré-diabetes e hipertensão. Meu médico ficou chocado com os exames depois do MetaFlux. Além de emagrecer, me curei. É transformação real."</p>
+          <div class="tcard-verified">✓ Aluno verificado</div>
+        </div>
+
+        <div class="tcard">
+          <div class="tcard-header">
+            <div class="tcard-avatar av-5"></div>
+            <div>
+              <div class="tcard-name">Patricia Lima</div>
+              <div class="tcard-meta">Porto Alegre, RS • -13 kg</div>
+            </div>
+            <div class="tcard-stars">★★★★★</div>
+          </div>
+          <p class="tcard-text">"Já tinha tentado mais de 10 dietas diferentes. O MetaFlux é completamente diferente — você aprende a comer de verdade, não a se punir. Resultado veio naturalmente."</p>
+          <div class="tcard-verified">✓ Aluna verificada</div>
+        </div>
+
+        <div class="tcard">
+          <div class="tcard-header">
+            <div class="tcard-avatar av-6"></div>
+            <div>
+              <div class="tcard-name">Diego Santana</div>
+              <div class="tcard-meta">Salvador, BA • -31 kg</div>
+            </div>
+            <div class="tcard-stars">★★★★★</div>
+          </div>
+          <p class="tcard-text">"31 kg em 6 meses. As pessoas não me reconhecem mais. Fui premiado no trabalho, meu relacionamento melhorou, minha autoestima foi às alturas. Obrigado, MetaFlux."</p>
+          <div class="tcard-verified">✓ Aluno verificado</div>
+        </div>
+
+      </div>
+
+      <div class="tcarousel-controls">
+        <button class="tc-btn tc-prev" id="tcPrev">←</button>
+        <div class="tc-dots" id="tcDots"></div>
+        <button class="tc-btn tc-next" id="tcNext">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     WHAT'S INCLUDED
+══════════════════════════════════════════ -->
+<section class="included-section">
+  <div class="container">
+    <div class="section-tag">O que você recebe</div>
+    <h2 class="section-title">Tudo que você precisa para<br/><em>transformar seu corpo</em></h2>
+
+    <div class="included-grid">
+      <div class="included-main reveal">
+        <div class="im-item">
+          <div class="im-icon">📱</div>
+          <div>
+            <h4>App MetaFlux</h4>
+            <p>Acompanhamento diário, treinos em vídeo, rastreamento de métricas e IA de nutrição personalizada.</p>
+          </div>
+          <div class="im-value">R$ 297</div>
+        </div>
+        <div class="im-item">
+          <div class="im-icon">🎬</div>
+          <div>
+            <h4>200+ Videoaulas em HD</h4>
+            <p>Conteúdo completo das 5 fases com explicações científicas e demonstrações práticas.</p>
+          </div>
+          <div class="im-value">R$ 497</div>
+        </div>
+        <div class="im-item">
+          <div class="im-icon">🍽️</div>
+          <div>
+            <h4>Cardápios e Receitas</h4>
+            <p>300+ receitas gostosas e saudáveis, cardápios semanais prontos para cada fase do método.</p>
+          </div>
+          <div class="im-value">R$ 197</div>
+        </div>
+        <div class="im-item">
+          <div class="im-icon">💪</div>
+          <div>
+            <h4>Biblioteca de Treinos</h4>
+            <p>80+ treinos de 20 minutos, sem equipamentos, classificados por nível e objetivo.</p>
+          </div>
+          <div class="im-value">R$ 347</div>
+        </div>
+        <div class="im-item">
+          <div class="im-icon">👥</div>
+          <div>
+            <h4>Comunidade VIP</h4>
+            <p>Grupo exclusivo com mais de 47 mil membros ativos, coaches e suporte 24/7.</p>
+          </div>
+          <div class="im-value">R$ 197</div>
+        </div>
+      </div>
+
+      <div class="bonuses-section reveal">
+        <div class="bonuses-header">
+          <span class="bonus-tag">BÔNUS EXCLUSIVOS</span>
+          <h3>Válidos apenas hoje</h3>
+        </div>
+        <div class="bonus-item">
+          <div class="bonus-icon">🎁</div>
+          <div>
+            <h4>Consulta Individual de Nutrição</h4>
+            <p>1h com nutricionista especializada do nosso time. Plano alimentar 100% personalizado.</p>
+            <div class="bonus-value">Valor: R$ 350</div>
+          </div>
+        </div>
+        <div class="bonus-item">
+          <div class="bonus-icon">🎁</div>
+          <div>
+            <h4>Masterclass Hormônios do Peso</h4>
+            <p>Aula de 3h com o Dr. Marcelo Fontes sobre como os hormônios controlam seu peso.</p>
+            <div class="bonus-value">Valor: R$ 247</div>
+          </div>
+        </div>
+        <div class="bonus-item">
+          <div class="bonus-icon">🎁</div>
+          <div>
+            <h4>Guia de Suplementação Inteligente</h4>
+            <p>Quais suplementos realmente funcionam, dosagens corretas e onde comprar com segurança.</p>
+            <div class="bonus-value">Valor: R$ 97</div>
+          </div>
+        </div>
+        <div class="bonus-total">
+          <span>Total em bônus:</span>
+          <strong>R$ 694 GRÁTIS</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="total-value reveal">
+      <p>Valor total do que você recebe:</p>
+      <div class="tv-amount">
+        <span class="tv-from">De R$ 2.032</span>
+        <span class="tv-arrow">→</span>
+        <span class="tv-to">Por apenas R$ 9,75/dia</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PRICING
+══════════════════════════════════════════ -->
+<section class="pricing-section" id="planos">
+  <div class="container">
+    <div class="section-tag">Planos</div>
+    <h2 class="section-title">Escolha sua <em>transformação</em></h2>
+    <p class="section-sub">Todos os planos incluem garantia incondicional de 30 dias. Sem risco para você.</p>
+
+    <div class="countdown-bar">
+      <span class="cd-icon">⏰</span>
+      <span>Oferta expira em: </span>
+      <span class="countdown" id="countdown">00:00:00</span>
+      <span class="cd-pulse"></span>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="price-card reveal">
+        <div class="pc-header">
+          <div class="pc-name">Essencial</div>
+          <div class="pc-desc">Para começar sua jornada</div>
+        </div>
+        <div class="pc-price">
+          <span class="pc-from">R$ 397</span>
+          <div class="pc-now">
+            <span class="pc-currency">R$</span>
+            <span class="pc-value">197</span>
+          </div>
+          <span class="pc-period">pagamento único</span>
+        </div>
+        <ul class="pc-features">
+          <li class="pcf-yes">Acesso ao método completo (12 semanas)</li>
+          <li class="pcf-yes">App MetaFlux por 6 meses</li>
+          <li class="pcf-yes">100+ videoaulas</li>
+          <li class="pcf-yes">Cardápios e receitas</li>
+          <li class="pcf-yes">Comunidade VIP</li>
+          <li class="pcf-no">Consulta de nutrição individual</li>
+          <li class="pcf-no">Masterclass hormônios</li>
+          <li class="pcf-no">Suporte prioritário</li>
+        </ul>
+        <a href="#" class="btn-outline btn-block">Começar Agora</a>
+      </div>
+
+      <div class="price-card price-featured reveal">
+        <div class="pc-ribbon">MAIS VENDIDO</div>
+        <div class="pc-header">
+          <div class="pc-name">Transformação</div>
+          <div class="pc-desc">Para resultados máximos</div>
+        </div>
+        <div class="pc-price">
+          <span class="pc-from">R$ 997</span>
+          <div class="pc-now">
+            <span class="pc-currency">R$</span>
+            <span class="pc-value">297</span>
+          </div>
+          <span class="pc-period">ou 12x de R$ 29,70</span>
+        </div>
+        <ul class="pc-features">
+          <li class="pcf-yes">Acesso vitalício ao método</li>
+          <li class="pcf-yes">App MetaFlux vitalício</li>
+          <li class="pcf-yes">200+ videoaulas em HD</li>
+          <li class="pcf-yes">300+ cardápios e receitas</li>
+          <li class="pcf-yes">80+ treinos em vídeo</li>
+          <li class="pcf-yes">Comunidade VIP exclusiva</li>
+          <li class="pcf-yes"><strong>+ Consulta de nutrição</strong></li>
+          <li class="pcf-yes"><strong>+ Masterclass hormônios</strong></li>
+        </ul>
+        <a href="#" class="btn-primary btn-block btn-pulse">Quero me Transformar</a>
+        <p class="pc-guarantee">🛡️ Garantia de 30 dias ou seu dinheiro de volta</p>
+      </div>
+
+      <div class="price-card reveal">
+        <div class="pc-header">
+          <div class="pc-name">Elite</div>
+          <div class="pc-desc">Para quem quer o melhor</div>
+        </div>
+        <div class="pc-price">
+          <span class="pc-from">R$ 1.997</span>
+          <div class="pc-now">
+            <span class="pc-currency">R$</span>
+            <span class="pc-value">597</span>
+          </div>
+          <span class="pc-period">ou 12x de R$ 59,70</span>
+        </div>
+        <ul class="pc-features">
+          <li class="pcf-yes">Tudo do plano Transformação</li>
+          <li class="pcf-yes">Mentorias em grupo mensais</li>
+          <li class="pcf-yes">Bioimpedância com nutricionista</li>
+          <li class="pcf-yes">Plano alimentar 100% personalizado</li>
+          <li class="pcf-yes">Suporte WhatsApp direto com coaches</li>
+          <li class="pcf-yes">Atualizações vitalícias do conteúdo</li>
+          <li class="pcf-yes"><strong>Check-ins semanais individuais</strong></li>
+          <li class="pcf-yes"><strong>Acesso a eventos presenciais</strong></li>
+        </ul>
+        <a href="#" class="btn-outline btn-block">Quero o Elite</a>
+      </div>
+    </div>
+
+    <div class="payment-methods">
+      <span>Aceito:</span>
+      <span class="pm-item">💳 Cartão de crédito</span>
+      <span class="pm-item">📱 Pix</span>
+      <span class="pm-item">🏦 Boleto bancário</span>
+      <span class="pm-item">🔒 Pagamento 100% seguro</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     GUARANTEE
+══════════════════════════════════════════ -->
+<section class="guarantee-section">
+  <div class="container">
+    <div class="guarantee-inner reveal">
+      <div class="guarantee-badge">
+        <div class="gb-ring"></div>
+        <div class="gb-content">
+          <div class="gb-num">30</div>
+          <div class="gb-text">DIAS DE<br/>GARANTIA</div>
+        </div>
+      </div>
+      <div class="guarantee-text">
+        <h2>Garantia Incondicional<br/><em>Sem Letras Miúdas</em></h2>
+        <p>Se por qualquer motivo você não ficar satisfeito com o MetaFlux nos primeiros 30 dias, basta enviar um e-mail para nossa equipe e devolveremos 100% do seu investimento. Sem perguntas, sem burocracia, sem enrolação.</p>
+        <p><strong>Você não tem nada a perder — e tem 12 a 30 kg a ganhar.</strong></p>
+        <a href="#planos" class="btn-primary">Começar com garantia total</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FAQ
+══════════════════════════════════════════ -->
+<section class="faq-section" id="faq">
+  <div class="container">
+    <div class="section-tag">Dúvidas frequentes</div>
+    <h2 class="section-title">Perguntas que você<br/><em>precisa ter respondidas</em></h2>
+
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          O MetaFlux funciona para quem tem mais de 50 anos?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Sim! Na verdade, 38% dos nossos alunos têm mais de 50 anos. O protocolo de equilíbrio hormonal foi especialmente desenvolvido para lidar com as mudanças metabólicas da maturidade, incluindo a menopausa e a andropause. Muitos relatam resultados ainda melhores que os mais jovens.</p>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          Preciso fazer academia para ter resultados?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Não! Todos os treinos do MetaFlux foram projetados para serem feitos em casa, sem equipamentos. São sequências de 20 minutos que geram mais queima calórica do que 1 hora de caminhada tradicional, graças ao protocolo HIIT adaptado.</p>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          Em quanto tempo verei resultados?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>A maioria dos alunos reporta sentir diferença já na primeira semana — menos inchaço, mais energia e melhor qualidade do sono. A perda de peso visível começa entre a 2ª e a 3ª semana. Em 12 semanas, a média é de 12 kg perdidos. Resultados variam individualmente.</p>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          Vou precisar comprar suplementos caros?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>O método funciona 100% sem suplementos. A suplementação é opcional e abordada apenas como complemento avançado para quem deseja acelerar os resultados. Os alimentos e o protocolo de exercícios já são suficientes para resultados expressivos.</p>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          O MetaFlux funciona para quem tem problemas de tireoide?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Temos protocolos adaptados para hipotireoidismo e hipertireoidismo. O módulo de equilíbrio hormonal aborda especificamente a função tireoidiana. Recomendamos sempre manter acompanhamento médico paralelo, especialmente se estiver em medicação.</p>
+        </div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-question">
+          Como funciona a garantia de 30 dias?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>É simples: se em 30 dias você não estiver satisfeito por qualquer motivo, basta enviar um e-mail para suporte@metaflux.com.br. Processamos o reembolso integral em até 5 dias úteis, sem fazer perguntas. Nossa taxa de reembolso é inferior a 1% — não porque dificultamos, mas porque os resultados são reais.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FINAL CTA
+══════════════════════════════════════════ -->
+<section class="final-cta">
+  <div class="final-bg">
+    <div class="blob blob-f1"></div>
+    <div class="blob blob-f2"></div>
+  </div>
+  <div class="container">
+    <div class="final-inner">
+      <div class="final-badge">⚡ Oferta por tempo limitado</div>
+      <h2 class="final-title">
+        A versão mais saudável<br/>de você está esperando.<br/>
+        <em>Quanto mais você espera,<br/>mais difícil fica.</em>
+      </h2>
+      <p class="final-sub">Cada dia que passa é um dia a mais com o metabolismo bloqueado. Comece hoje e veja a diferença em menos de 7 dias.</p>
+      <a href="#planos" class="btn-primary btn-xl btn-pulse">
+        Sim! Quero me Transformar Agora
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+      <div class="final-trust">
+        <span>🔒 Pagamento Seguro</span>
+        <span>🛡️ Garantia de 30 dias</span>
+        <span>⭐ 4.9/5 de avaliação</span>
+        <span>👥 47.000+ alunos</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-icon">◈</span> MetaFlux
+        </a>
+        <p>Transformação metabólica baseada em ciência. O único método que resolve a causa raiz do ganho de peso.</p>
+        <div class="footer-social">
+          <a href="#" class="fs-link">Instagram</a>
+          <a href="#" class="fs-link">YouTube</a>
+          <a href="#" class="fs-link">Podcast</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h5>Método</h5>
+        <a href="#metodo">As 5 Fases</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer-links">
+        <h5>Empresa</h5>
+        <a href="#">Sobre Nós</a>
+        <a href="#">Blog Científico</a>
+        <a href="#">Imprensa</a>
+        <a href="#">Afiliados</a>
+      </div>
+      <div class="footer-links">
+        <h5>Suporte</h5>
+        <a href="#">Central de Ajuda</a>
+        <a href="#">Política de Privacidade</a>
+        <a href="#">Termos de Uso</a>
+        <a href="#">Contato</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 MetaFlux. Todos os direitos reservados. CNPJ 12.345.678/0001-99</p>
+      <p class="footer-disclaimer">Os resultados apresentados são individuais e podem variar. Consulte um médico antes de iniciar qualquer programa de emagrecimento. Este produto não se destina a diagnosticar, tratar, curar ou prevenir doenças.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════════════════
+     STICKY CTA BAR
+══════════════════════════════════════════ -->
+<div class="sticky-bar" id="stickyBar">
+  <div class="sb-left">
+    <span class="sb-offer">🔥 70% OFF terminando em <strong id="sbCountdown">00:00:00</strong></span>
+  </div>
+  <a href="#planos" class="btn-primary">Garantir Desconto</a>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
